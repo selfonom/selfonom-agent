@@ -16,3 +16,7 @@ pnpm run build
 Requests go to `/api`; run [selfonom-api](https://github.com/selfonom/selfonom-api) alongside and proxy or serve both under one origin.
 
 Docs: [selfonom-docs](https://github.com/selfonom/selfonom-docs).
+
+## License
+
+[MIT](LICENSE)
