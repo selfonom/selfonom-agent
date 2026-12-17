@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Opening dashboard</title>
+    <script>
+      (function () {
+        var routes = ['portfolio', 'strategies', 'automation', 'activity', 'mcp', 'settings'];
+        var parts = window.location.pathname.split('/').filter(Boolean);
+        var hasProjectBase = parts.length > 1 && routes.indexOf(parts[0]) === -1;
+        var base = hasProjectBase ? '/' + parts[0] + '/' : '/';
+        var routeParts = hasProjectBase ? parts.slice(1) : parts;
+        var route = '/' + routeParts.join('/');
+        window.location.replace(base + '?selfonom_route=' + encodeURIComponent(route));
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
